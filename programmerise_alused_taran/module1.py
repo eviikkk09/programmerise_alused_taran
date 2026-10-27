@@ -67,3 +67,30 @@ except :
 a="Kill-koll"
 b="Killadi-koll"
 print(a.upper() * 3 + b.upper() + a.upper() * 3 + b.upper() + a.upper() * 3)
+#Ülesanne 5
+#Eelnevaid teadmisi kasutades kirjuta programm, mis väljastaks:
+#kill-koll kill-koll killadi-koll kill-koll kill-koll killadi-koll kill-koll kill-koll kill-koll
+#kill-koll
+
+a="Kill-koll"
+b="Killadi-koll"
+print(a.upper() * 3 + b.upper() + a.upper() * 3 + b.upper() + a.upper() * 3)
+
+#Ülesanne6
+#Koosta programm, mis väljastaks järgmised laulusõnad suurte tähtedega:
+
+print("Rong see sõitis tsuhh tsuhh tsuhh,".upper())
+print("""piilupart oli rongijuht.
+Rattad tegid rat tat taa,
+rat tat taa ja tat tat taa.
+Aga seal rongi peal,
+kas sa tead, kes olid seal?
+
+Rong see sõitis tuut tuut tuut,
+piilupart oli rongijuht.
+Rattad tegid kill koll koll,
+kill koll koll ja kill koll kill..""".upper())
+
+
+
+#....Sisend, väljund, tingimus....
