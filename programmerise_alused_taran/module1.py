@@ -1,61 +1,69 @@
 import calendar
 from datetime import *
 from calendar import *
-#Ülesanne1
+#Ãœlesanne1
 tana=date.today()
-print(f"Täna \nTäna on {tana}")
+print(f"TÃ¤na \nTÃ¤na on {tana}")
 
 # 27/12/2022
 tana1 = tana.strftime("%d/%m/%Y")
-print(f"Täna on {tana1}")
+print(f"TÃ¤na on {tana1}")
 
 # December 27, 2022
 tana2 = tana.strftime("%B %d, %Y")
-print(f"Täna on {tana2}")
+print(f"TÃ¤na on {tana2}")
 
 # 12/27/22
 tana3 = tana.strftime("%m/%d/%y")
-print(f"Täna on {tana3}")
+print(f"TÃ¤na on {tana3}")
 # Dec-27-2022
 tana4 = tana.strftime("%b-%d-%Y")
-print(f"Täna on {tana4}")
+print(f"TÃ¤na on {tana4}")
 
-#Omadused day, month, year kasutatakse päeva, kuu ja aasta parameetri leidmiseks date klassist.
-#Arvuta mitu päeva on jäänud kuu lõpuni, aasta lõpuni.
-#Arvuta oma vanus aastates, kuudes ja päevades.
+#Omadused day, month, year kasutatakse pÃ¤eva, kuu ja aasta parameetri leidmiseks date klassist.
+#Arvuta mitu pÃ¤eva on jÃ¤Ã¤nud kuu lÃµpuni, aasta lÃµpuni.
+#Arvuta oma vanus aastates, kuudes ja pÃ¤evades.
 
-print("Täna on", tana.day)
-print("päev, kuu number on", tana.month)
+print("TÃ¤na on", tana.day)
+print("pÃ¤ev, kuu number on", tana.month)
 print("ja aasta on", tana.year)
 
-kuulõpuni=monthrange(tana.year, tana.month)[1] - tana.day
-print("Kuu lõpuni on jäänud", kuulõpuni, "päeva.")
-aastalõpuni=(date(tana.year, 12, 31) - tana). days
-print("Aasta lõpuni on jäänud", aastalõpuni, "päeva.")
-sünnipäev=date(2009, 09, 21)
-vanus=aastalõpuni//365
+kuulÃµpuni=monthrange(tana.year, tana.month)[1] - tana.day
+print("Kuu lÃµpuni on jÃ¤Ã¤nud", kuulÃµpuni, "pÃ¤eva.")
+aastalÃµpuni=(date(tana.year, 12, 31) - tana). days
+print("Aasta lÃµpuni on jÃ¤Ã¤nud", aastalÃµpuni, "pÃ¤eva.")
+sÃ¼nnipÃ¤ev=date(2009, 09, 21)
+vanus=aastalÃµpuni//365
 print("Oled", vanus, "aastat, ")
-print((aastalõpuni%365)//30, "kuud ja")
-print((aastalõpuni%365)%30, "päeva vana.")
+print((aastalÃµpuni%365)//30, "kuud ja")
+print((aastalÃµpuni%365)%30, "pÃ¤eva vana.")
 
-#Ülesanne2
-#Koosta programm on öeldud tehte 3 + 8 / (4 - 2) * 4 vastuse?
-#+Kuidas mõjutab sulgude kasutamine/kasutamata jätmine tööd?
-#+Katseta erinevaid kombinatsioone paralleelselt ning lisa ka selgitavad tekstid, et väljund oleks arusaadav.
+#Ãœlesanne2
+#Koosta programm on Ã¶eldud tehte 3 + 8 / (4 - 2) * 4 vastuse?
+#+Kuidas mÃµjutab sulgude kasutamine/kasutamata jÃ¤tmine tÃ¶Ã¶d?
+#+Katseta erinevaid kombinatsioone paralleelselt ning lisa ka selgitavad tekstid, et vÃ¤ljund oleks arusaadav.
 
 print("3 + 8 / (4 - 2) * 4 =", 3 + 8 / (4 - 2) * 4)
 print(" 3 + 8 / 4 - 2 * 4 =", 3 + 8 / 4 - 2 * 4)
 print(" (3 + 8) / 4 - 2 * 4 ", (3 + 8) / 4 - 2 * 4)
 
-#Ülesanne3
+#Ãœlesanne3
 #Ruudu sees asub ring. Ringi raadius on R.
-#Leia ja väljasta ekraanile ruudu pindala, ruudu ümbermõõt, ringi pindala, ringi ümbermõõt.
+#Leia ja vÃ¤ljasta ekraanile ruudu pindala, ruudu Ã¼mbermÃµÃµt, ringi pindala, ringi Ã¼mbermÃµÃµt.
 from math import pi
 try:
     R=float(input("Sisesta ringi raadius: "))
 print("Ruudu pindala:", R**2)
-print("Ruudu ümbermõõt:", 4*R)
+print("Ruudu Ã¼mbermÃµÃµt:", 4*R)
 print("Ringi pindala:", pi*R**2)
-print("Ringi ümbermõõt:", 2*pi*R)
+print("Ringi Ã¼mbermÃµÃµt:", 2*pi*R)
 except : 
     print("Valed andmed")
+    #Ãœlesanne 5
+#Eelnevaid teadmisi kasutades kirjuta programm, mis vÃ¤ljastaks:
+#kill-koll kill-koll killadi-koll kill-koll kill-koll killadi-koll kill-koll kill-koll kill-koll
+#kill-koll
+
+a="Kill-koll"
+b="Killadi-koll"
+print(a.upper() * 3 + b.upper() + a.upper() * 3 + b.upper() + a.upper() * 3)
