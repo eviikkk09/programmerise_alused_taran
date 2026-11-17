@@ -81,3 +81,66 @@ try:
         print("remonti ei teha")
 except ValueError:
     print("Viga: kasuta numbreid pikkuse ja laiuse sisestamiseks")    
+#Ülesanne4
+#Küsi toote alghind. Kui alghind on üle 700 euro, arvuta hind 30% soodustusega.
+#Muul juhul jääb hind samaks. 
+#Kuva lõplik hind kahe komakohaga.
+alghind=float(input("Siseste toote alghind: "))
+if alghind>700:
+    lõpphind=alghind*0,7
+else:
+    lõpphind=alghind
+print(f"Lõplik hind on: {lõpphind} €")
+#Ülesanne5
+#Küsi toatemperatuur ja teata, kas see on üle 18 kraadi (soovitatav toasoojus talvel).
+#Temperatuur võib olla ka negatiivne või kümnendarv,
+#seega kontrolli sisendit try/except abil.
+try:
+    temperatuur=float(input("Sisesta toatemperatuur: "))
+    if temperatuur>18:
+        print("Temperatuur on üle 18 kraadi")
+    else:
+        print("Temperatuur ei ole 18 kraadi")
+except ValueError:
+    print("viga sisend")
+#Ülesanne6
+#Küsi inimese pikkus sentimeetrites ja teata,
+#kas ta on lühike, keskmise pikkusega või pikk. 
+#Piirid pane ise paika ja kirjuta need programmi alguses kommentaarina.
+pikkus=float(input("Sisesta oma pikkus sentimeetrites: "))
+
+if pikkus<0:
+    print("Sisesta positiivne arv")
+if pikkus<150:
+    print("Sa oled lühike")
+if pikkus<165:
+    print("Sa oled keskmise pikkusega")
+else:
+    print("Sa oled pikk")
+#Ülesanne8
+#PoesKüsi kasutajalt iga toote kohta eraldi, 
+#kas ta soovib seda osta: piim, sai, leib ja vähemalt kaks toodet veel.
+# Toodete hinnad loo juhuslikult moodulist random, 
+# näiteks round(random.uniform(0.5, 3), 2).
+# Kui kasutaja soovib toodet osta, küsi kogus. Kontrolli, 
+# et kogus on täisarv (isdigit()).
+# Lõpus kuva tšekk: iga ostetud toote nimi, kogus, 
+# hind ja summa ning kõige all kogusumma.
+from random import *
+summa=0
+arve="Toode Kogous Hind Kokku\n"
+valik=input("Kas soovid osta piima? (jah/ei) ")
+if valik.lower()=="jah":
+    kogus=input("Kui palju piima soovid osta (täisarv): ")
+    if kogus.isdigit():
+        kogus=int(kogus)
+        piim_hind=round(uniform(0.5, 3), 2)
+        print(f"Piima hind on {piim_hind} eurot")
+        summa+round(kogus*piim_hind,2)
+        print(f"Piima kogusumma on {summa} eurot")
+        arve+=f"piim {kogus} {piim_hind} {kogus*hind}"
+    else:
+        print("Viga: vale hind")
+else:
+    print("Selge: Piima ei taha")
+print(f"Kogusumma on: {summa} eurot")
