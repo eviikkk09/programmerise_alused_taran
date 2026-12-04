@@ -1,0 +1,62 @@
+#Ülesanne1
+# Loo list ['piim', 'leib', 'või']. Lisa lõppu juust, algusesse munad, 
+# eemalda või. Sorteeri tähestiku järgi ja väljasta iga toode eraldi real numbriga.
+tooded=['piim', 'leib', 'või']
+print("Algne nimekiri:\n", tooted)
+tooted.append('juust')
+print("Nimekiri pärast juustu lisamist:\n", tooted)
+tooted.insert(0,'munad')
+print("Nimekiri pärast munade lisamist:\n", tooted)
+tooted.remove('või')
+print("Nimekiri pärast või lisamist:\n", tooted)
+tooted.sort()
+print("Nimekiri pärast sorteerimist:\n", tooted)
+
+for i, toode in enumerate(tooted, 1):
+    print(f"{i}. {toode}")
+# ÜL2. Hinded
+# Antud on hinnete li
+hinded = [4, 5, 3, 5, 2, 4, 5]
+print("Hinnad on:", hinnad)
+print("Hinnete arv:", len(hinnad))
+keskmine = sum(hinnad) / len(hinnad)
+print("Keskmine hinne: {:.2f}".format(keskmine))
+print("Parim hinne:", max(hinnad))
+print("Halvim hinne:", min(hinnad))
+print("Viite on:", hinnad.count(5))
+# ÜL3. Nädalapäev
+# Salvesta nädalapäevade nimed listi. Küsi number 1–7 ja väljasta vastav päev ilma
+#  if…elif-ahelata, kasutades indeksit. Kontrolli, et number oleks õiges vahemikus.
+nalapäevad = ["esmaspäev", 
+              "teisipäev", 
+              "kolmapäev", 
+              "neljapäev", 
+              "reede", 
+              "laupäev", 
+              "pühapäev"]
+while True:
+    try:
+        number = int(input("Sisesta number 1-7: ")) #kui sis4estatud 2
+        if 1 <= number <= 7:
+            break
+        else:
+            print("Palun sisesta number vahemikus 1-7.")
+    except ValueError:
+        print("See ei ole täisarv")
+print(f"{number}. päev on {nadalapäevad[number - 1]}")
+#ÜL4. Viis arvu
+# Küsi kasutajalt 5 arvu ja salvesta need listi. Väljasta list 
+# sisestamise järjekorras, tagurpidi ja kasvavalt sorteerituna.
+arvud = []
+for i in range(5):
+    while True:
+        try:
+            arv = float(input(f"Sisesta {i+1}. arv:"))
+            arvud.append(arv)
+            break
+        except ValueError:
+            print("See ei ole arv.")
+print("Sisestatud arvud:", arvud)
+print("arvud tagurpidi:", arvud[::-1])
+print("Aruvud kasvavalt sorteerituna:", sorted(arvud))
+print("Arvud kasvavalt sorteerituna:", sorted(arvud, reverse=True))
